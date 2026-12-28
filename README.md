@@ -10,7 +10,6 @@
 
 *Interactive dashboard showcasing customer demographics, churn patterns, revenue impact, and retention insights.*
 
-This project was developed as part of the Data Science & Analytics Internship — Future Interns (Task 2).
 
 ---
 
